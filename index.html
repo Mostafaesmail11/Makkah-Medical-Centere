@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makkah Medical Centre | Trusted Family Healthcare in Fujairah</title>
+    <meta name="description" content="Makkah Medical Centre — Fujairah's trusted multi-speciality clinic. Expert gynecology, dentistry, pediatrics & family medicine with compassionate care. Rated 4.8★.">
+    <meta name="keywords" content="Makkah Medical Centre, Fujairah clinic, dentist Fujairah, gynecologist Fujairah, Dr Rabia Akram, Dr Jafeena Aboobacker, مركز مكة الطبي, طبيب الفجيرة">
+    <meta property="og:title" content="Makkah Medical Centre | Your Health Is Our Priority">
+    <meta property="og:description" content="Fujairah's trusted family clinic. Expert gynecology, dentistry, pediatrics & more with compassionate care.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/hero-clinic.webp">
+    <meta name="theme-color" content="#1B3A7A">
+
+    <link rel="icon" href="assets/images/logo.webp" type="image/webp">
+    <link rel="apple-touch-icon" href="assets/images/logo.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <!-- SVG grain filter (global) -->
+    <svg style="position:fixed;width:0;height:0;pointer-events:none" aria-hidden="true">
+        <filter id="noise">
+            <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+            <feColorMatrix type="saturate" values="0"/>
+        </filter>
+    </svg>
+
+    <!-- ===== HEADER / NAV ===== -->
+    <header id="site-header" class="site-header">
+        <nav class="nav-container" aria-label="Primary navigation">
+            <a href="#hero" class="nav-brand" aria-label="Makkah Medical Centre home">
+                <span class="nav-logo-img">
+                    <img src="assets/images/logo.webp" alt="Makkah Medical Centre logo" width="60" height="60">
+                </span>
+                <span class="nav-brand-text">
+                    <span class="brand-name">Makkah</span>
+                    <span class="brand-sub">MEDICAL CENTRE</span>
+                </span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link active" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#services" class="nav-link" data-en="Services" data-ar="خدماتنا">Services</a></li>
+                <li><a href="#about" class="nav-link" data-en="About" data-ar="من نحن">About</a></li>
+                <li><a href="#doctors" class="nav-link" data-en="Doctors" data-ar="الأطباء">Doctors</a></li>
+                <li><a href="#reviews" class="nav-link" data-en="Reviews" data-ar="التقييمات">Reviews</a></li>
+                <li><a href="#contact" class="nav-link" data-en="Contact" data-ar="تواصل">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="btn btn--lang" id="lang-toggle" aria-label="Switch language">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                    <span data-en="العربية" data-ar="English">العربية</span>
+                </button>
+                <a href="#contact" class="btn btn--primary" data-en="Book Now" data-ar="احجز الآن">Book Now</a>
+            </div>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+        <div class="mobile-menu-overlay"></div>
+        <div class="mobile-menu-panel">
+            <ul class="mobile-nav-links">
+                <li><a href="#hero" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#services" data-en="Services" data-ar="خدماتنا">Services</a></li>
+                <li><a href="#about" data-en="About" data-ar="من نحن">About</a></li>
+                <li><a href="#doctors" data-en="Doctors" data-ar="الأطباء">Doctors</a></li>
+                <li><a href="#reviews" data-en="Reviews" data-ar="التقييمات">Reviews</a></li>
+                <li><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></li>
+            </ul>
+            <div class="mobile-nav-actions">
+                <a href="#contact" class="btn btn--primary btn--full" data-en="Book Appointment" data-ar="احجز موعدًا">Book Appointment</a>
+                <button class="btn btn--outline btn--lang-mobile" id="lang-toggle-mobile">
+                    <span data-en="العربية" data-ar="English">العربية</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <img src="assets/images/hero-clinic.webp" alt="Interior of Makkah Medical Centre reception in Fujairah" class="hero-bg-img">
+                <div class="hero-gradient"></div>
+                <div class="hero-mesh" aria-hidden="true"></div>
+            </div>
+
+            <!-- Decorative twin-arc signature (echoes the logo) -->
+            <div class="hero-arcs" aria-hidden="true">
+                <svg viewBox="0 0 800 800" preserveAspectRatio="none">
+                    <path class="arc arc-blue" d="M 680 120 A 340 340 0 1 1 680 680" />
+                    <path class="arc arc-red" d="M 120 680 A 340 340 0 1 1 120 120" />
+                </svg>
+            </div>
+
+            <div class="hero-content">
+                <span class="hero-eyebrow" data-en="· Fujairah · Since 2011" data-ar="· الفجيرة · منذ 2011">· Fujairah · Since 2011</span>
+                <h1 class="hero-title">
+                    <span class="hero-line hero-line--1" data-en="Your Health" data-ar="صحتك">Your Health</span>
+                    <span class="hero-line hero-line--2">
+                        <span class="word word-1" data-en="Is" data-ar="هي">Is</span>
+                        <span class="word word-2" data-en="Our" data-ar="أولويتنا">Our</span>
+                        <span class="word word-3" data-en="Priority" data-ar="الأولى">Priority</span>
+                    </span>
+                </h1>
+                <p class="hero-desc" data-en="A trusted multi-speciality family clinic in Fujairah. Compassionate doctors, gentle treatments, and honest pricing — caring for your family as if you were our own for over a decade." data-ar="عيادة عائلية متعددة التخصصات موثوقة في الفجيرة. أطباء رحماء وعلاج لطيف وأسعار عادلة — نعتني بعائلتك كما نعتني بأهلنا منذ أكثر من عقد.">A trusted multi-speciality family clinic in Fujairah. Compassionate doctors, gentle treatments, and honest pricing — caring for your family as if you were our own for over a decade.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn--primary btn--lg">
+                        <span data-en="Book an Appointment" data-ar="احجز موعدًا">Book an Appointment</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="https://wa.me/971566040940?text=Hello%20Makkah%20Medical%20Centre%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--lg">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>
+                        <span data-en="Chat on WhatsApp" data-ar="راسلنا على واتساب">Chat on WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-scroll" aria-hidden="true">
+                <div class="hero-scroll-line"></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- ===== WELCOME STRIP ===== -->
+        <section class="welcome" aria-label="Welcome">
+            <div class="container">
+                <div class="welcome-inner reveal">
+                    <div class="welcome-quote">
+                        <svg width="40" height="32" viewBox="0 0 40 32" fill="currentColor" aria-hidden="true"><path d="M0 18C0 8 6 0 16 0v6c-5 0-8 4-8 10h8v16H0V18zm24 0C24 8 30 0 40 0v6c-5 0-8 4-8 10h8v16H24V18z"/></svg>
+                        <p data-en="We believe great medicine begins with listening. Every visit at Makkah Medical Centre starts with understanding you — your story, your family, your worries. The treatment follows." data-ar="نؤمن أن الطب الحقيقي يبدأ بالإنصات. كل زيارة إلى مركز مكة الطبي تبدأ بفهمك — قصتك وعائلتك ومخاوفك. أما العلاج فيأتي بعد ذلك.">We believe great medicine begins with listening. Every visit at Makkah Medical Centre starts with understanding you — your story, your family, your worries. The treatment follows.</p>
+                    </div>
+                    <div class="welcome-sign">
+                        <span data-en="— The team at Makkah Medical Centre" data-ar="— فريق مركز مكة الطبي">— The team at Makkah Medical Centre</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES ===== -->
+        <section class="services" id="services">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-eyebrow" data-en="What we treat" data-ar="ما نعالجه">What we treat</span>
+                    <h2 class="section-title" data-en="One clinic. Every speciality your family needs." data-ar="عيادة واحدة. كل التخصصات التي تحتاجها عائلتك.">One clinic. Every speciality your family needs.</h2>
+                    <p class="section-desc" data-en="From routine check-ups to specialist care — gynecology, dentistry, pediatrics, diabetes and more under one trusted roof." data-ar="من الفحوصات الروتينية إلى الرعاية المتخصصة — طب النساء والأسنان والأطفال والسكري والمزيد تحت سقف واحد موثوق.">From routine check-ups to specialist care — gynecology, dentistry, pediatrics, diabetes and more under one trusted roof.</p>
+                </header>
+
+                <div class="services-grid">
+
+                    <article class="service-card service-card--feature reveal" data-service="Gynecology & Obstetrics">
+                        <div class="service-card-img">
+                            <img src="assets/images/service-gynae.webp" alt="Gynecology and obstetrics consultation room" loading="lazy">
+                        </div>
+                        <div class="service-card-body">
+                            <span class="service-card-sub" data-en="SPECIALIST CARE" data-ar="رعاية متخصصة">SPECIALIST CARE</span>
+                            <h3 data-en="Gynecology &amp; Obstetrics" data-ar="طب النساء والتوليد">Gynecology &amp; Obstetrics</h3>
+                            <p data-en="Full pregnancy care, fertility support, PCOS &amp; menstrual health, ultrasound, contraception &amp; safe delivery — led by our specialist gynecologist." data-ar="رعاية الحمل الكاملة ودعم الخصوبة ومتلازمة تكيس المبايض وصحة الدورة الشهرية والموجات فوق الصوتية ووسائل منع الحمل والولادة الآمنة — بإشراف طبيبتنا الأخصائية.">Full pregnancy care, fertility support, PCOS &amp; menstrual health, ultrasound, contraception &amp; safe delivery — led by our specialist gynecologist.</p>
+                            <div class="service-badges">
+                                <span data-en="Ultrasound · 50 AED" data-ar="أشعة · 50 درهم">Ultrasound · 50 AED</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card reveal" data-service="Dentistry">
+                        <div class="service-card-img">
+                            <img src="assets/images/service-dental.webp" alt="Modern dental treatment room" loading="lazy">
+                        </div>
+                        <div class="service-card-body">
+                            <span class="service-card-sub" data-en="DENTAL CLINIC" data-ar="عيادة الأسنان">DENTAL CLINIC</span>
+                            <h3 data-en="Dentistry" data-ar="طب الأسنان">Dentistry</h3>
+                            <p data-en="Painless fillings, cleanings, extractions, root canals &amp; orthodontics with the gentle touch our patients can't stop recommending." data-ar="حشوات وتنظيف وخلع وعلاج جذور وتقويم بدون ألم — بلمسة لطيفة يوصي بها مرضانا دائمًا.">Painless fillings, cleanings, extractions, root canals &amp; orthodontics with the gentle touch our patients can't stop recommending.</p>
+                            <div class="service-badges">
+                                <span data-en="Filling · 50 AED" data-ar="حشوة · 50 درهم">Filling · 50 AED</span>
+                                <span data-en="Cleaning · 50 AED" data-ar="تنظيف · 50 درهم">Cleaning · 50 AED</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card reveal" data-service="General Practice">
+                        <div class="service-card-img">
+                            <img src="assets/images/service-general.webp" alt="General practice consultation room" loading="lazy">
+                        </div>
+                        <div class="service-card-body">
+                            <span class="service-card-sub" data-en="FAMILY MEDICINE" data-ar="طب الأسرة">FAMILY MEDICINE</span>
+                            <h3 data-en="General Practice" data-ar="الطب العام">General Practice</h3>
+                            <p data-en="Everyday health care for every age — fevers, infections, chronic conditions, check-ups and referrals. The doctor your family calls first." data-ar="رعاية صحية يومية لكل الأعمار — حمى وعدوى وأمراض مزمنة وفحوصات وإحالات. الطبيب الذي تتصل به عائلتك أولًا.">Everyday health care for every age — fevers, infections, chronic conditions, check-ups and referrals. The doctor your family calls first.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card service-card--icon reveal" data-service="Pediatrics">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2a5 5 0 015 5c0 2-1 3-2 4s-1 2-1 3h-4c0-1 0-2-1-3s-2-2-2-4a5 5 0 015-5z"/><path d="M9 18h6M10 22h4"/></svg>
+                        </div>
+                        <div class="service-card-body">
+                            <span class="service-card-sub" data-en="LITTLE ONES" data-ar="الأطفال">LITTLE ONES</span>
+                            <h3 data-en="Pediatric Care" data-ar="طب الأطفال">Pediatric Care</h3>
+                            <p data-en="Gentle check-ups, vaccinations, school physicals and newborn care — a warm, friendly space for children of all ages." data-ar="فحوصات لطيفة وتطعيمات وفحوصات المدارس ورعاية حديثي الولادة — مساحة دافئة وودودة للأطفال من جميع الأعمار.">Gentle check-ups, vaccinations, school physicals and newborn care — a warm, friendly space for children of all ages.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card service-card--icon reveal" data-service="Diabetes Care">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2C8 6 6 9 6 13a6 6 0 0012 0c0-4-2-7-6-11z"/></svg>
+                        </div>
+                        <div class="service-card-body">
+                            <span class="service-card-sub" data-en="LONG-TERM CARE" data-ar="رعاية طويلة المدى">LONG-TERM CARE</span>
+                            <h3 data-en="Diabetes &amp; Chronic Care" data-ar="السكري والأمراض المزمنة">Diabetes &amp; Chronic Care</h3>
+                            <p data-en="Comprehensive diabetes check-ups, hypertension, thyroid &amp; lifestyle counselling — with patient follow-up that doesn't stop at the door." data-ar="فحوصات شاملة لمرض السكري وضغط الدم والغدة الدرقية وتوجيه نمط الحياة — مع متابعة لا تنتهي بمغادرة العيادة.">Comprehensive diabetes check-ups, hypertension, thyroid &amp; lifestyle counselling — with patient follow-up that doesn't stop at the door.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card service-card--icon reveal" data-service="Injections & Nursing">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 2l8 8-4 4-8-8 4-4zM10 8l-6 6v4h4l6-6M4 20l2-2"/></svg>
+                        </div>
+                        <div class="service-card-body">
+                            <span class="service-card-sub" data-en="SKILLED HANDS" data-ar="أيدي ماهرة">SKILLED HANDS</span>
+                            <h3 data-en="Injections &amp; Nursing" data-ar="الحقن والتمريض">Injections &amp; Nursing</h3>
+                            <p data-en="IV drips, injections, wound dressings and lab work — delivered by nurses our patients call &quot;painless&quot; more often than any other phrase." data-ar="التنقيط الوريدي والحقن وتضميد الجروح والمختبر — من ممرضات يصفهن مرضانا بـ &quot;بدون ألم&quot; أكثر من أي عبارة أخرى.">IV drips, injections, wound dressings and lab work — delivered by nurses our patients call "painless" more often than any other phrase.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="services-cta reveal">
+                    <a href="https://wa.me/971566040940?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark btn--lg" data-en="Ask About Any Service" data-ar="استفسر عن أي خدمة">Ask About Any Service</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-layout">
+                    <div class="about-visual reveal">
+                        <div class="about-img-stack">
+                            <div class="about-img about-img--main">
+                                <img src="assets/images/clinic-reception.webp" alt="Makkah Medical Centre reception" loading="lazy">
+                            </div>
+                            <div class="about-credentials" aria-hidden="true">
+                                <div class="about-credential">
+                                    <span class="credential-number">4.8<em>★</em></span>
+                                    <span class="credential-label">Google rating · 58 reviews</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-content">
+                        <span class="section-eyebrow reveal" data-en="About us" data-ar="من نحن">About us</span>
+                        <h2 class="section-title reveal" data-en="A family clinic built on trust, patience and honest care." data-ar="عيادة عائلية قائمة على الثقة والصبر والرعاية الصادقة.">A family clinic built on trust, patience and honest care.</h2>
+                        <p class="about-text reveal" data-en="For over a decade, families across Fujairah — Emirati, Indian, Pakistani, Filipino, Egyptian and many more — have walked through our doors for one reason: our team listens first." data-ar="لأكثر من عقد من الزمان، تزور عائلات من جميع أنحاء الفجيرة — إماراتيون وهنود وباكستانيون وفلبينيون ومصريون — عيادتنا لسبب واحد: فريقنا يُنصت أولًا.">For over a decade, families across Fujairah — Emirati, Indian, Pakistani, Filipino, Egyptian and many more — have walked through our doors for one reason: our team listens first.</p>
+                        <p class="about-text reveal" data-en="Our doctors explain every procedure in full. Our nurses are famous for painless injections. Our prices stay honest. And for patients whose cases reach us at midnight, our gynecologist has been known to come in at 12 a.m. — because some moments in life cannot wait." data-ar="أطباؤنا يشرحون كل إجراء بالكامل. ممرضاتنا مشهورات بحقن خالية من الألم. أسعارنا تبقى صادقة. وللمرضى الذين تصلنا حالاتهم في منتصف الليل، قد تأتي طبيبتنا النسائية في الساعة 12 صباحًا — لأن بعض اللحظات في الحياة لا يمكن أن تنتظر.">Our doctors explain every procedure in full. Our nurses are famous for painless injections. Our prices stay honest. And for patients whose cases reach us at midnight, our gynecologist has been known to come in at 12 a.m. — because some moments in life cannot wait.</p>
+
+                        <div class="about-features">
+                            <div class="about-feature reveal">
+                                <div class="feature-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                                </div>
+                                <div>
+                                    <strong data-en="Gentle &amp; Painless" data-ar="لطيف وبدون ألم">Gentle &amp; Painless</strong>
+                                    <span data-en="Extractions, fillings and injections patients barely feel" data-ar="خلع وحشوات وحقن لا يشعر بها المرضى تقريبًا">Extractions, fillings and injections patients barely feel</span>
+                                </div>
+                            </div>
+                            <div class="about-feature reveal">
+                                <div class="feature-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                                </div>
+                                <div>
+                                    <strong data-en="Always Nearby" data-ar="دائمًا قريبون">Always Nearby</strong>
+                                    <span data-en="Open 7 days · morning &amp; evening · behind Old ADCB Bank" data-ar="مفتوحون 7 أيام · صباحًا ومساءً · خلف بنك ADCB القديم">Open 7 days · morning &amp; evening · behind Old ADCB Bank</span>
+                                </div>
+                            </div>
+                            <div class="about-feature reveal">
+                                <div class="feature-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                </div>
+                                <div>
+                                    <strong data-en="Honest Pricing" data-ar="أسعار صادقة">Honest Pricing</strong>
+                                    <span data-en="Transparent consultations · dental offers from 50 AED" data-ar="استشارات شفافة · عروض أسنان من 50 درهم">Transparent consultations · dental offers from 50 AED</span>
+                                </div>
+                            </div>
+                            <div class="about-feature reveal">
+                                <div class="feature-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+                                </div>
+                                <div>
+                                    <strong data-en="Recognised by UAE MOH" data-ar="معتمدون من وزارة الصحة الإماراتية">Recognised by UAE MOH</strong>
+                                    <span data-en="Awarded by the Fujairah Ministry of Health &amp; Prevention" data-ar="مكرمون من وزارة الصحة ووقاية المجتمع بالفجيرة">Awarded by the Fujairah Ministry of Health &amp; Prevention</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== DOCTORS ===== -->
+        <section class="doctors" id="doctors">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-eyebrow" data-en="Meet the team" data-ar="تعرّف على الفريق">Meet the team</span>
+                    <h2 class="section-title" data-en="The doctors your family will remember by name." data-ar="الأطباء الذين ستتذكرهم عائلتك بأسمائهم.">The doctors your family will remember by name.</h2>
+                </header>
+
+                <div class="doctors-grid">
+                    <article class="doctor-card doctor-card--feature reveal">
+                        <div class="doctor-initial"><span>RA</span></div>
+                        <div class="doctor-card-body">
+                            <h3>Dr. Rabia Akram</h3>
+                            <span class="doctor-role" data-en="Specialist Gynecologist &amp; Obstetrician" data-ar="أخصائية النساء والتوليد">Specialist Gynecologist &amp; Obstetrician</span>
+                            <p data-en="&quot;Calm, detailed, and genuinely kind — she explained everything and took her time.&quot; Dr. Rabia is an expert in contraception, infertility, PCOS, ultrasound and safe delivery." data-ar="&quot;هادئة ودقيقة وطيبة حقًا — شرحت كل شيء ولم تستعجل.&quot; د. رابعة أخصائية في وسائل منع الحمل والعقم ومتلازمة تكيس المبايض والموجات فوق الصوتية والولادة الآمنة.">"Calm, detailed, and genuinely kind — she explained everything and took her time." Dr. Rabia is an expert in contraception, infertility, PCOS, ultrasound and safe delivery.</p>
+                            <div class="doctor-tags">
+                                <span>Gynecology</span><span>Ultrasound</span><span>Maternity</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card doctor-card--feature reveal">
+                        <div class="doctor-initial"><span>JA</span></div>
+                        <div class="doctor-card-body">
+                            <h3>Dr. Jafeena Aboobacker</h3>
+                            <span class="doctor-role" data-en="Lead Dentist" data-ar="طبيبة الأسنان الرئيسية">Lead Dentist</span>
+                            <p data-en="&quot;Removed my tooth in two minutes without any pain.&quot; Dr. Jafeena's gentle precision has made her Fujairah's go-to dentist for fillings, extractions, root canals and braces." data-ar="&quot;خلعت ضرسي في دقيقتين بدون أي ألم.&quot; أصبحت د. جفينة خيار الفجيرة الأول للحشوات والخلع وعلاج الجذور والتقويم.">"Removed my tooth in two minutes without any pain." Dr. Jafeena's gentle precision has made her Fujairah's go-to dentist for fillings, extractions, root canals and braces.</p>
+                            <div class="doctor-tags">
+                                <span>Dentistry</span><span>Root Canal</span><span>Orthodontics</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card reveal">
+                        <div class="doctor-initial"><span>MM</span></div>
+                        <div class="doctor-card-body">
+                            <h3>Dr. Mudassir Maqsood</h3>
+                            <span class="doctor-role" data-en="General Practitioner" data-ar="طبيب عام">General Practitioner</span>
+                            <p data-en="Trusted family physician. Known for thorough diagnoses, patient follow-up and a calm, reassuring presence." data-ar="طبيب أسرة موثوق. يُعرف بالتشخيص الدقيق ومتابعة المرضى وحضوره الهادئ المطمئن.">Trusted family physician. Known for thorough diagnoses, patient follow-up and a calm, reassuring presence.</p>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card reveal">
+                        <div class="doctor-initial"><span>UH</span></div>
+                        <div class="doctor-card-body">
+                            <h3>Dr. Usman Habib</h3>
+                            <span class="doctor-role" data-en="General Practitioner" data-ar="طبيب عام">General Practitioner</span>
+                            <p data-en="Warm bedside manner and a focus on chronic care — diabetes, hypertension and long-term wellness." data-ar="طريقة دافئة في التعامل مع المرضى وتركيز على الرعاية المزمنة — السكري وضغط الدم والعافية طويلة المدى.">Warm bedside manner and a focus on chronic care — diabetes, hypertension and long-term wellness.</p>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card reveal">
+                        <div class="doctor-initial"><span>AR</span></div>
+                        <div class="doctor-card-body">
+                            <h3>Dr. Ateeq Ur Rehman</h3>
+                            <span class="doctor-role" data-en="General Practitioner" data-ar="طبيب عام">General Practitioner</span>
+                            <p data-en="Everyday medicine done right — fevers, infections, injuries and same-day consultations." data-ar="الطب اليومي كما يجب — حمى وعدوى وإصابات واستشارات في نفس اليوم.">Everyday medicine done right — fevers, infections, injuries and same-day consultations.</p>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card reveal">
+                        <div class="doctor-initial"><span>RJ</span></div>
+                        <div class="doctor-card-body">
+                            <h3>Dr. Raihanath Junif</h3>
+                            <span class="doctor-role" data-en="General Dentist" data-ar="طبيبة أسنان عامة">General Dentist</span>
+                            <p data-en="Cleanings, fillings and gentle children's dentistry — patients leave smiling." data-ar="تنظيف وحشوات وطب أسنان لطيف للأطفال — يغادر المرضى وهم يبتسمون.">Cleanings, fillings and gentle children's dentistry — patients leave smiling.</p>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card reveal">
+                        <div class="doctor-initial"><span>MH</span></div>
+                        <div class="doctor-card-body">
+                            <h3>Dr. Mohsina Haseeb</h3>
+                            <span class="doctor-role" data-en="General Dentist" data-ar="طبيبة أسنان عامة">General Dentist</span>
+                            <p data-en="Cosmetic dentistry, teeth whitening and preventative care with meticulous attention to detail." data-ar="طب الأسنان التجميلي وتبييض الأسنان والرعاية الوقائية مع اهتمام دقيق بالتفاصيل.">Cosmetic dentistry, teeth whitening and preventative care with meticulous attention to detail.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== REVIEWS ===== -->
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-eyebrow" data-en="Google reviews" data-ar="تقييمات جوجل">Google reviews</span>
+                    <h2 class="section-title" data-en="4.8&#x2605; from 58 real families." data-ar="4.8&#x2605; من 58 عائلة حقيقية.">4.8&#x2605; from 58 real families.</h2>
+                </header>
+            </div>
+
+            <div class="reviews-marquee" aria-label="Patient reviews">
+                <div class="reviews-track" id="reviews-track">
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"Dr. Rabia Akram is truly exceptional. We are forever grateful to her for coming immediately at 12 a.m. and guiding us calmly and confidently during a very critical time. Professionalism with true compassion."</p>
+                        <footer class="review-author"><div class="review-avatar">AS</div><div><strong>Abdul Shakoor</strong><span>Verified Patient</span></div></footer>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"I had a very good experience. All the staff are very kind and helpful. Especially Dr. Rabia from Gynecology — she is very caring, calm and explains everything."</p>
+                        <footer class="review-author"><div class="review-avatar">SH</div><div><strong>Shahana</strong><span>Gynecology Patient</span></div></footer>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"I visited Dr. Jafeena for a tooth filling and the entire process was smooth and comfortable. She explained everything, made sure I was at ease, and I barely felt any discomfort."</p>
+                        <footer class="review-author"><div class="review-avatar">SG</div><div><strong>Safeer Gholam</strong><span>Dental Patient</span></div></footer>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"Gynae consultation + ultrasound was only 50 AED. Dr. Rabia explained everything in detail in a calm and polite manner. Her kindness was truly wonderful."</p>
+                        <footer class="review-author"><div class="review-avatar">NS</div><div><strong>Nirjalasanjel</strong><span>Verified Patient</span></div></footer>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"Sister Subitha gave me an injection very professionally and without pain. All staff are friendly and smiling. I recommend to everyone."</p>
+                        <footer class="review-author"><div class="review-avatar">MA</div><div><strong>Majid Abdul</strong><span>Verified Patient</span></div></footer>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"Dr. Jafeena removed my tooth very professionally, without any pain within 2 minutes. I wish you good health Dr. Jafeena — thank you."</p>
+                        <footer class="review-author"><div class="review-avatar">SV</div><div><strong>Sinan VK</strong><span>Dental Patient</span></div></footer>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"I had prolonged joint pain and took treatment at many clinics with no cure. Now I feel so much better after Makkah Medical. Everyone treats you kindly — very reasonable price too."</p>
+                        <footer class="review-author"><div class="review-avatar">SS</div><div><strong>Subitha Selvan</strong><span>Verified Patient</span></div></footer>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"Dr. Mudassir and the nursing and reception staff are doing a great job. After treatment for viral fever I feel much better. May God bless them."</p>
+                        <footer class="review-author"><div class="review-avatar">PS</div><div><strong>Padmanabha Swamy</strong><span>Family Patient</span></div></footer>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"Staff are very professional and friendly. Prices are too good compared to other medical centres. Services also top-notch. I recommend to all."</p>
+                        <footer class="review-author"><div class="review-avatar">AK</div><div><strong>Aliya Khan</strong><span>Verified Patient</span></div></footer>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CTA BANNER ===== -->
+        <section class="cta-banner" aria-label="Book a visit">
+            <div class="cta-banner-bg" aria-hidden="true"></div>
+            <div class="container">
+                <div class="cta-content reveal">
+                    <h2 data-en="Let's take care of what matters most." data-ar="لنعتنِ بأهم ما يهمك.">Let's take care of what matters most.</h2>
+                    <p data-en="Whether it's a routine check-up, a dental concern or an expecting mother's first scan — our doors (and our WhatsApp) are open." data-ar="سواء كان فحصًا دوريًا أو قلقًا بشأن الأسنان أو أول تصوير لأم حامل — أبوابنا (وواتساب أيضًا) مفتوحة.">Whether it's a routine check-up, a dental concern or an expecting mother's first scan — our doors (and our WhatsApp) are open.</p>
+                    <div class="cta-actions">
+                        <a href="https://wa.me/971566040940?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="btn btn--white btn--lg">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>
+                            <span data-en="WhatsApp Us" data-ar="راسلنا على واتساب">WhatsApp Us</span>
+                        </a>
+                        <a href="tel:+97192225051" class="btn btn--outline-white btn--lg" data-en="Call +971 9 222 5051" data-ar="اتصل 5051 222 9 971+">Call +971 9 222 5051</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT / BOOKING ===== -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <span class="section-eyebrow section-eyebrow--light" data-en="Book your visit" data-ar="احجز زيارتك">Book your visit</span>
+                        <h2 class="section-title section-title--light" data-en="Tell us what you need." data-ar="أخبرنا بما تحتاجه.">Tell us what you need.</h2>
+                        <p class="contact-text" data-en="Send a message and we'll confirm your appointment on WhatsApp within minutes during clinic hours. No insurance required." data-ar="أرسل رسالة وسنؤكد موعدك عبر واتساب خلال دقائق خلال ساعات العمل. لا حاجة للتأمين.">Send a message and we'll confirm your appointment on WhatsApp within minutes during clinic hours. No insurance required.</p>
+
+                        <ul class="contact-details">
+                            <li>
+                                <a href="tel:+97192225051" class="contact-item">
+                                    <span class="contact-icon-dark">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                                    </span>
+                                    <span>
+                                        <span class="contact-label" data-en="Clinic Landline" data-ar="هاتف العيادة">Clinic Landline</span>
+                                        <span class="contact-value" dir="ltr">+971 9 222 5051</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://wa.me/971566040940" target="_blank" rel="noopener noreferrer" class="contact-item">
+                                    <span class="contact-icon-dark contact-icon-dark--wa">
+                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>
+                                    </span>
+                                    <span>
+                                        <span class="contact-label">WhatsApp</span>
+                                        <span class="contact-value" dir="ltr">+971 56 604 0940</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="contact-item contact-item--static">
+                                <span class="contact-icon-dark">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                                </span>
+                                <span>
+                                    <span class="contact-label" data-en="Working Hours" data-ar="ساعات العمل">Working Hours</span>
+                                    <span class="contact-value" data-en="Sat–Thu: 9AM–1PM &amp; 5PM–10PM · Fri: 9AM–12PM &amp; 5PM–10PM" data-ar="السبت–الخميس: 9ص–1م و5م–10م · الجمعة: 9ص–12م و5م–10م">Sat–Thu: 9AM–1PM &amp; 5PM–10PM · Fri: 9AM–12PM &amp; 5PM–10PM</span>
+                                </span>
+                            </li>
+                            <li class="contact-item contact-item--static">
+                                <span class="contact-icon-dark">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                </span>
+                                <span>
+                                    <span class="contact-label" data-en="Location" data-ar="الموقع">Location</span>
+                                    <span class="contact-value" data-en="Eid Musalla Rd · Al Muhatta · Behind Old ADCB Bank · Fujairah" data-ar="شارع عيد المصلى · المحطة · خلف بنك ADCB القديم · الفجيرة">Eid Musalla Rd · Al Muhatta · Behind Old ADCB Bank · Fujairah</span>
+                                </span>
+                            </li>
+                        </ul>
+
+                        <div class="contact-socials">
+                            <a href="https://www.instagram.com/makkah_medical_centere/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                                <span>@makkah_medical_centere</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrap reveal">
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="name" data-en="Your Name" data-ar="اسمك">Your Name</label>
+                                <input type="text" id="name" name="name" required data-placeholder-en="Full name" data-placeholder-ar="الاسم الكامل" placeholder="Full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" data-en="Phone Number" data-ar="رقم الهاتف">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required data-placeholder-en="05X XXX XXXX" data-placeholder-ar="05X XXX XXXX" placeholder="05X XXX XXXX" dir="ltr">
+                            </div>
+                            <div class="form-group">
+                                <label for="service" data-en="Which service?" data-ar="أي خدمة؟">Which service?</label>
+                                <select id="service" name="service">
+                                    <option value="" data-en="Select a service" data-ar="اختر الخدمة">Select a service</option>
+                                    <option value="gynecology" data-en="Gynecology &amp; Obstetrics" data-ar="النساء والتوليد">Gynecology &amp; Obstetrics</option>
+                                    <option value="dentistry" data-en="Dentistry" data-ar="طب الأسنان">Dentistry</option>
+                                    <option value="general" data-en="General Practice" data-ar="الطب العام">General Practice</option>
+                                    <option value="pediatrics" data-en="Pediatric Care" data-ar="طب الأطفال">Pediatric Care</option>
+                                    <option value="diabetes" data-en="Diabetes &amp; Chronic Care" data-ar="السكري والأمراض المزمنة">Diabetes &amp; Chronic Care</option>
+                                    <option value="injections" data-en="Injections &amp; Nursing" data-ar="الحقن والتمريض">Injections &amp; Nursing</option>
+                                    <option value="other" data-en="Something else" data-ar="شيء آخر">Something else</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" data-en="Message (optional)" data-ar="رسالة (اختياري)">Message (optional)</label>
+                                <textarea id="message" name="message" rows="3" data-placeholder-en="Tell us what you need help with…" data-placeholder-ar="أخبرنا بما تحتاج مساعدة فيه…" placeholder="Tell us what you need help with…"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full btn--lg">
+                                <span data-en="Send on WhatsApp" data-ar="أرسل عبر واتساب">Send on WhatsApp</span>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>
+                            </button>
+                            <p class="form-note" data-en="By sending you agree to receive a reply on WhatsApp." data-ar="بإرسال الطلب أنت توافق على تلقي الرد على واتساب.">By sending you agree to receive a reply on WhatsApp.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MAP ===== -->
+        <section class="map-section" aria-label="Clinic location on map">
+            <iframe
+                src="https://www.google.com/maps?q=Makkah+Medical+Centre+Fujairah&output=embed"
+                width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Makkah Medical Centre location in Fujairah">
+            </iframe>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.webp" alt="Makkah Medical Centre" width="44" height="44" class="footer-logo-img">
+                        <div>
+                            <span class="footer-name">Makkah</span>
+                            <span class="footer-sub">MEDICAL CENTRE</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc" data-en="Fujairah's trusted family clinic since 2011. Your health is our priority." data-ar="عيادة عائلية موثوقة في الفجيرة منذ 2011. صحتك هي أولويتنا.">Fujairah's trusted family clinic since 2011. Your health is our priority.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Explore" data-ar="تصفح">Explore</h4>
+                    <ul>
+                        <li><a href="#services" data-en="Services" data-ar="خدماتنا">Services</a></li>
+                        <li><a href="#about" data-en="About" data-ar="من نحن">About</a></li>
+                        <li><a href="#doctors" data-en="Doctors" data-ar="الأطباء">Doctors</a></li>
+                        <li><a href="#reviews" data-en="Reviews" data-ar="التقييمات">Reviews</a></li>
+                        <li><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Specialities" data-ar="التخصصات">Specialities</h4>
+                    <ul>
+                        <li><a href="#services" data-en="Gynecology &amp; Obstetrics" data-ar="النساء والتوليد">Gynecology &amp; Obstetrics</a></li>
+                        <li><a href="#services" data-en="Dentistry" data-ar="طب الأسنان">Dentistry</a></li>
+                        <li><a href="#services" data-en="General Practice" data-ar="الطب العام">General Practice</a></li>
+                        <li><a href="#services" data-en="Pediatric Care" data-ar="طب الأطفال">Pediatric Care</a></li>
+                        <li><a href="#services" data-en="Diabetes Care" data-ar="رعاية السكري">Diabetes Care</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Get in touch" data-ar="تواصل معنا">Get in touch</h4>
+                    <address>
+                        <ul>
+                            <li><a href="tel:+97192225051" dir="ltr">+971 9 222 5051</a></li>
+                            <li><a href="https://wa.me/971566040940" target="_blank" rel="noopener noreferrer" dir="ltr">+971 56 604 0940</a></li>
+                            <li><a href="https://www.instagram.com/makkah_medical_centere/" target="_blank" rel="noopener noreferrer">@makkah_medical_centere</a></li>
+                            <li data-en="Eid Musalla Rd, Fujairah UAE" data-ar="شارع عيد المصلى، الفجيرة، الإمارات">Eid Musalla Rd, Fujairah UAE</li>
+                        </ul>
+                    </address>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Makkah Medical Centre · <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+                <p class="footer-tag" data-en="Your Health Is Our Priority" data-ar="صحتك هي أولويتنا">Your Health Is Our Priority</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp FAB -->
+    <a href="https://wa.me/971566040940?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="Chat with Makkah Medical Centre on WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
